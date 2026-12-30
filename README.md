@@ -4,6 +4,10 @@ Dados usados para desenhar a curva ROC do Heimdall ECG, versão 1, na detecção
 
 São os 1.871 pacientes do conjunto de teste, um ECG por paciente, feito até 24 horas antes do cateterismo. Os escores vêm da avaliação de 23-12-2026, com o modelo e os limiares já fixados.
 
+![Curva ROC do Heimdall ECG no conjunto de teste, com AUROC de 0,883, os limiares de exclusão e de confirmação, os critérios de ST e o diagnóstico de IAMCSST na alta](curva-roc.png)
+
+A linha azul é a curva real, sem suavização, e a faixa é o intervalo de confiança de 95%, ponto a ponto. Os quadrados azuis mostram o modelo com a mesma especificidade de cada comparador: 57,3% de sensibilidade contra os critérios de ST e 49,7% contra o diagnóstico de infarto com supradesnivelamento do segmento ST (IAMCSST) na alta. O diagnóstico de alta usa mais informação do que o ECG.
+
 ## Arquivo
 
 `curva-roc-teste.csv`: uma linha por paciente, em ordem decrescente de escore. Não traz número de exame nem identificação de paciente.
