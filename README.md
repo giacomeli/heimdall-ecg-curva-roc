@@ -59,3 +59,11 @@ Os escores e a medida automática dos critérios de ST foram produzidos neste es
 
 - Os dados vêm de um só hospital, na China, e só de pacientes que fizeram cateterismo.
 - O modelo é de pesquisa. O escore não deve orientar a conduta de nenhum paciente.
+
+## Licença
+
+[CC BY 4.0](LICENSE): você pode copiar, usar e adaptar estes dados, inclusive para fins comerciais, desde que cite a fonte.
+
+> HEIMDALL ECG. **Dados da curva ROC**. 2026. Disponível em: https://github.com/giacomeli/heimdall-ecg-curva-roc.
+
+A base original de Du et al. (2026) continua sob CC0.
